@@ -1,11 +1,10 @@
 {
-  "versao": "0.7.1",
+  "versao": "0.7.2",
   "novidades": [
-    "Painel: novo botão Roda de habilidades com cálculo inteligente por vocação e confirmação antes de resetar",
-    "Barra automática: inclui automaticamente as magias de rotação liberadas na Roda de habilidades"
+    "Barra automática: knight usa Utani Tempo Hur (Charge) no lugar de Utani Hur quando disponível (nível 25+)"
   ],
-  "arquivo": "versoes/0.7.1/PeiperBotNG.exe",
-  "sha256": "12409f74345860e35fbb6b68c5d30abfac7167bc39de788c62c96e4e53d0ea57",
+  "arquivo": "versoes/0.7.2/PeiperBotNG.exe",
+  "sha256": "1dca9e7fa471a758c8702c3b74bb2c63c6f0edd8ec740a8b293ab3475544b861",
   "tamanho": 12203008,
-  "assinatura": "2fOVLUw94tz8mESENeGwFeabaK09DvIECoo2+EpJwvpkKhJJ0jdJY3WPtl6GUsWO4Tn4kUEd46Anl7q+SWT/CQ=="
+  "assinatura": "SdDEezD6fWfuQF2THQ5mX2MYn4g0XHjr0L3uXYf7m3x25nRpWvO5fkv6l55O+UureSpaWQ4CjvSvv5nwkSvOCQ=="
 }
