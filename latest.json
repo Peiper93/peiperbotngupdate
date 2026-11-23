@@ -1,10 +1,11 @@
 {
-  "versao": "0.7.0",
+  "versao": "0.7.1",
   "novidades": [
-    "Painel: o XP por hora de cada personagem não despenca mais no meio da caçada"
+    "Painel: novo botão Roda de habilidades com cálculo inteligente por vocação e confirmação antes de resetar",
+    "Barra automática: inclui automaticamente as magias de rotação liberadas na Roda de habilidades"
   ],
-  "arquivo": "versoes/0.7.0/PeiperBotNG.exe",
-  "sha256": "929584cc1a5a6d2589aa4c7169477793ef105b42ebf3fc28ddeab89883f5c291",
-  "tamanho": 12097024,
-  "assinatura": "yuoYr1mbRj/QSSbpINLdqf77ALj3MW9UQ6LGwkSWN/0OKT2RcaQ6Q8RKmZ6wByTtrXyuY0PNiE0w5HG4xzU9Aw=="
+  "arquivo": "versoes/0.7.1/PeiperBotNG.exe",
+  "sha256": "12409f74345860e35fbb6b68c5d30abfac7167bc39de788c62c96e4e53d0ea57",
+  "tamanho": 12203008,
+  "assinatura": "2fOVLUw94tz8mESENeGwFeabaK09DvIECoo2+EpJwvpkKhJJ0jdJY3WPtl6GUsWO4Tn4kUEd46Anl7q+SWT/CQ=="
 }
