@@ -1,10 +1,10 @@
 {
-  "versao": "0.7.2",
+  "versao": "0.7.3",
   "novidades": [
-    "Barra automática: knight usa Utani Tempo Hur (Charge) no lugar de Utani Hur quando disponível (nível 25+)"
+    "Painel: novo botão Distribuir novos pontos, que completa a Roda de habilidades com os pontos livres sem reset e sem gastar gold"
   ],
-  "arquivo": "versoes/0.7.2/PeiperBotNG.exe",
-  "sha256": "1dca9e7fa471a758c8702c3b74bb2c63c6f0edd8ec740a8b293ab3475544b861",
-  "tamanho": 12203008,
-  "assinatura": "SdDEezD6fWfuQF2THQ5mX2MYn4g0XHjr0L3uXYf7m3x25nRpWvO5fkv6l55O+UureSpaWQ4CjvSvv5nwkSvOCQ=="
+  "arquivo": "versoes/0.7.3/PeiperBotNG.exe",
+  "sha256": "f6e2feaf7b1b8fb4530487d425bd88b3b755cc41d08a44ca3f51423d2ac09d07",
+  "tamanho": 12233216,
+  "assinatura": "5DoJM0U68H6F8/DE7tpSejNXK4oaNQtd+ZsQKRFevqo965OPO7QA1W8jYnI/nwznJZTRRilDcwb8f68pMU9kCQ=="
 }
