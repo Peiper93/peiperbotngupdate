@@ -1,10 +1,11 @@
 {
-  "versao": "0.7.4",
+  "versao": "0.7.5",
   "novidades": [
-    "Barra automática: aprende em cada cave o jeito de usar as magias de área que causa mais dano"
+    "Barra automática: a party cura melhor o knight nas caves que batem forte",
+    "Nova opção na barra automática: paladino usa UH no knight (dá para desligar)"
   ],
-  "arquivo": "versoes/0.7.4/PeiperBotNG.exe",
-  "sha256": "955e35b7966f7d2c3d39b89479bfad6ef52c6af10f14215d0272d3ea7f75645b",
-  "tamanho": 12432896,
-  "assinatura": "Jh8GRmK/srLxGhO04CqFPiubdzrYZd6FCUJmVMQqkJsbup0ROGQ4AEZ0FWtz4lOlAGCrcsBJHw2k3EsUqJU7Ag=="
+  "arquivo": "versoes/0.7.5/PeiperBotNG.exe",
+  "sha256": "a3d206311be249b4512c19f51af1d20bbb2ad9d2c24ed07b1cd471f28216e6c6",
+  "tamanho": 12438528,
+  "assinatura": "0uyk2lMhQE+L08ckRgul3QzHZjIerHxG/Qou+jHLa76pekBn6Er4slGBlglmUTwukezWd27dBFpvKC5A2W9pDA=="
 }
