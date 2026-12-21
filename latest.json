@@ -1,11 +1,11 @@
 {
-  "versao": "0.7.5",
+  "versao": "0.7.6",
   "novidades": [
-    "Barra automática: a party cura melhor o knight nas caves que batem forte",
-    "Nova opção na barra automática: paladino usa UH no knight (dá para desligar)"
+    "Roda de habilidades: distribuição de pontos mais inteligente para cada vocação",
+    "Roda de habilidades: o plano se adapta ao jeito que cada personagem caça"
   ],
-  "arquivo": "versoes/0.7.5/PeiperBotNG.exe",
-  "sha256": "a3d206311be249b4512c19f51af1d20bbb2ad9d2c24ed07b1cd471f28216e6c6",
-  "tamanho": 12438528,
-  "assinatura": "0uyk2lMhQE+L08ckRgul3QzHZjIerHxG/Qou+jHLa76pekBn6Er4slGBlglmUTwukezWd27dBFpvKC5A2W9pDA=="
+  "arquivo": "versoes/0.7.6/PeiperBotNG.exe",
+  "sha256": "675a5cc2a80a1527e00709d5bc1ddff743c9ee6c99807ac4b21f03dafcbf30b5",
+  "tamanho": 12463104,
+  "assinatura": "6AMUTrDkkWeePVOn8sdTZfOZwa2MIdRe9mNjW9HbiCKIR2m2zVVX9ZpIwRs5U1jBjpnWTN1hsKFYqvT04q3vDQ=="
 }
