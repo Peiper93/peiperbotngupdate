@@ -1,11 +1,11 @@
 {
-  "versao": "0.7.6",
+  "versao": "0.7.7",
   "novidades": [
-    "Roda de habilidades: distribuição de pontos mais inteligente para cada vocação",
-    "Roda de habilidades: o plano se adapta ao jeito que cada personagem caça"
+    "Barra automática e roda de habilidades: mais dano em área nas caças em party",
+    "Correção: a barra automática do knight podia parar de se ajustar em algumas caves"
   ],
-  "arquivo": "versoes/0.7.6/PeiperBotNG.exe",
-  "sha256": "675a5cc2a80a1527e00709d5bc1ddff743c9ee6c99807ac4b21f03dafcbf30b5",
-  "tamanho": 12463104,
-  "assinatura": "6AMUTrDkkWeePVOn8sdTZfOZwa2MIdRe9mNjW9HbiCKIR2m2zVVX9ZpIwRs5U1jBjpnWTN1hsKFYqvT04q3vDQ=="
+  "arquivo": "versoes/0.7.7/PeiperBotNG.exe",
+  "sha256": "be1f821fcc6cfc09f1a1115eb41b8d2778d2839af5041f67a942ff34aed152c5",
+  "tamanho": 12474880,
+  "assinatura": "NMAkCx+7bax0QctZ6Y1VJFBjI5pqN22LnSERHzhUujyzznz+NBq68q2jY9HDZuYE+lkKwHethPRg9mK/HXElBg=="
 }
