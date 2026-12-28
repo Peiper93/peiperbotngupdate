@@ -1,11 +1,11 @@
 {
-  "versao": "0.7.7",
+  "versao": "0.7.8",
   "novidades": [
-    "Barra automática e roda de habilidades: mais dano em área nas caças em party",
-    "Correção: a barra automática do knight podia parar de se ajustar em algumas caves"
+    "Barra automática: mais experiência nas caças em party",
+    "Barra automática: a party mata mais rápido os últimos monstros de cada grupo"
   ],
-  "arquivo": "versoes/0.7.7/PeiperBotNG.exe",
-  "sha256": "be1f821fcc6cfc09f1a1115eb41b8d2778d2839af5041f67a942ff34aed152c5",
-  "tamanho": 12474880,
-  "assinatura": "NMAkCx+7bax0QctZ6Y1VJFBjI5pqN22LnSERHzhUujyzznz+NBq68q2jY9HDZuYE+lkKwHethPRg9mK/HXElBg=="
+  "arquivo": "versoes/0.7.8/PeiperBotNG.exe",
+  "sha256": "5a1e1d03aa4295ffafb6e5c02b0452ab604624adbf7ceef62bd08f52ddabd0a7",
+  "tamanho": 12478976,
+  "assinatura": "EBRzUhpEDAHSFIaOzjAsJO7UvFHs7KDWI2l2f2qYwVbBCbFCnKT85SEWKNRLvQbGMBwJQz+lDPM2FEn9rPa9Dg=="
 }
