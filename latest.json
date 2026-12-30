@@ -1,11 +1,12 @@
 {
-  "versao": "0.7.8",
+  "versao": "0.7.9",
   "novidades": [
-    "Barra automática: mais experiência nas caças em party",
-    "Barra automática: a party mata mais rápido os últimos monstros de cada grupo"
+    "Desempenho muito mais leve em party, inclusive em PCs dual-core",
+    "Janelas minimizadas e em segundo plano consomem quase zero de CPU e RAM",
+    "Modo Eco e interface do Painel otimizados sem perder nenhuma função"
   ],
-  "arquivo": "versoes/0.7.8/PeiperBotNG.exe",
-  "sha256": "5a1e1d03aa4295ffafb6e5c02b0452ab604624adbf7ceef62bd08f52ddabd0a7",
-  "tamanho": 12478976,
-  "assinatura": "EBRzUhpEDAHSFIaOzjAsJO7UvFHs7KDWI2l2f2qYwVbBCbFCnKT85SEWKNRLvQbGMBwJQz+lDPM2FEn9rPa9Dg=="
+  "arquivo": "versoes/0.7.9/PeiperBotNG.exe",
+  "sha256": "6001a69f61d45980843fadffdd8ccdfd85bda4d86ffa177f3fbe7f002d0553b9",
+  "tamanho": 12482048,
+  "assinatura": "Vi0VC0d/g1vbDnWGF/dvo6EpkK9D2QaMWlIZr/A3RX9nfi5QjEwoHgLQf20g2CRr239R0QkCu1dNdXUdHxp6Bw=="
 }
