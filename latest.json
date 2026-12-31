@@ -1,12 +1,12 @@
 {
-  "versao": "0.7.9",
+  "versao": "0.8.0",
   "novidades": [
-    "Desempenho muito mais leve em party, inclusive em PCs dual-core",
-    "Janelas minimizadas e em segundo plano consomem quase zero de CPU e RAM",
-    "Modo Eco e interface do Painel otimizados sem perder nenhuma função"
+    "Todas as contas agora compartilham 1 único Chrome (menos processos e menos RAM)",
+    "Cada personagem continua em sua própria janela na grade 2x2 com perfil isolado",
+    "Extensões internas ocultas do Chrome desativadas para economizar ainda mais memória"
   ],
-  "arquivo": "versoes/0.7.9/PeiperBotNG.exe",
-  "sha256": "6001a69f61d45980843fadffdd8ccdfd85bda4d86ffa177f3fbe7f002d0553b9",
-  "tamanho": 12482048,
-  "assinatura": "Vi0VC0d/g1vbDnWGF/dvo6EpkK9D2QaMWlIZr/A3RX9nfi5QjEwoHgLQf20g2CRr239R0QkCu1dNdXUdHxp6Bw=="
+  "arquivo": "versoes/0.8.0/PeiperBotNG.exe",
+  "sha256": "58d30621a2e3fb1c9c95c274681d085b980defb4812ef590b3ae280177620b39",
+  "tamanho": 12510720,
+  "assinatura": "nz1YjyoVhwTj38qmTuVg60ZSLZxI4ACexjkyoAsUtRLXiO2G034Wxh91LkFlV09sfIiNFKTBm56rA+QeoC8kDQ=="
 }
