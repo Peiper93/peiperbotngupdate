@@ -1,12 +1,11 @@
 {
-  "versao": "0.8.2",
+  "versao": "0.8.3",
   "novidades": [
-    "Controle as janelas pelo painel. Envie todas para a bandeja do Windows ou escolha quais restaurar por personagem.",
-    "Novas opções para abrir contas minimizadas, agrupar janelas e manter o painel junto ao relógio.",
-    "Ative ou desative o rateio de custos da party em Comandos."
+    "As janelas do jogo agora são minimizadas antes de ir para a bandeja do Windows.",
+    "Após dois segundos de carregamento do mapa, o jogo passa a 6 FPS nas janelas minimizadas ou na bandeja para reduzir o uso de CPU."
   ],
-  "arquivo": "versoes/0.8.2/PeiperBotNG.exe",
-  "sha256": "145cdf4005340561ee8838d051db6672b678cf98945f90674adbbf89d51babd9",
-  "tamanho": 12623872,
-  "assinatura": "uOm8V5iZVqz8MQY15vsSgRm2ICgbfcTWutQIpD9wlTnmTXGzVQfqli94sRB9DHk3V9UQlm9SW1ZQICPJYbdGDA=="
+  "arquivo": "versoes/0.8.3/PeiperBotNG.exe",
+  "sha256": "558b558b2d7085e17b0ac51e850726a9bf4fa458fe3c2244f8fa1f05ea402036",
+  "tamanho": 12624384,
+  "assinatura": "t6vz90klH0Y2jjsZS+L2tnfv5gy2Z+WvHZIPKE/lX3PrBmQorqqWyYH0iZfGcgREZmoZvlzCD28Gvbfll24qDA=="
 }
