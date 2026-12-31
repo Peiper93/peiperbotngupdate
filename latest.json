@@ -1,12 +1,12 @@
 {
-  "versao": "0.8.1",
+  "versao": "0.8.2",
   "novidades": [
-    "Barra automática: runas de 2s não bloqueiam mais magias de área (como Divine Caldera, waves e UEs) em nenhum nível ou teste de ordem",
-    "Barra automática: Roda do Destino considerada por completo também em alvo único e runas (Runic Mastery e bônus de magias)",
-    "Busca de caçadas na aba Caçada corrigida para clicar e filtrar caves ou monstros sem fechar a lista"
+    "Controle as janelas pelo painel. Envie todas para a bandeja do Windows ou escolha quais restaurar por personagem.",
+    "Novas opções para abrir contas minimizadas, agrupar janelas e manter o painel junto ao relógio.",
+    "Ative ou desative o rateio de custos da party em Comandos."
   ],
-  "arquivo": "versoes/0.8.1/PeiperBotNG.exe",
-  "sha256": "0913c62c5182d3b39c9b12a4172cbfea76d0daea2673924dfe11a4fee2bb4039",
-  "tamanho": 12545536,
-  "assinatura": "Q6Qv23mtrTuiIxdNI6HfM5GKxoiece3PMw2X66yvqCe+WxWcmRtfaoev2+q8jc4aPbavjFJ8dd0voAMWDooTDQ=="
+  "arquivo": "versoes/0.8.2/PeiperBotNG.exe",
+  "sha256": "145cdf4005340561ee8838d051db6672b678cf98945f90674adbbf89d51babd9",
+  "tamanho": 12623872,
+  "assinatura": "uOm8V5iZVqz8MQY15vsSgRm2ICgbfcTWutQIpD9wlTnmTXGzVQfqli94sRB9DHk3V9UQlm9SW1ZQICPJYbdGDA=="
 }
