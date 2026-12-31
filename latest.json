@@ -1,11 +1,12 @@
 {
-  "versao": "0.8.3",
+  "versao": "0.8.4",
   "novidades": [
-    "As janelas do jogo agora são minimizadas antes de ir para a bandeja do Windows.",
-    "Após dois segundos de carregamento do mapa, o jogo passa a 6 FPS nas janelas minimizadas ou na bandeja para reduzir o uso de CPU."
+    "Na Caçada e no Bestiary, edite as porcentagens de vida e mana e o mínimo de monstros por magia ou runa. Os ajustes são separados por PT, modo e vocação.",
+    "As mudanças entram durante a caça. Só os valores editados ficam fixos. Use a seta para voltar ao automático.",
+    "O Knight agora usa limites de cura por faixa de nível e antecipa a Exura Gran Ico em relação à poção de vida."
   ],
-  "arquivo": "versoes/0.8.3/PeiperBotNG.exe",
-  "sha256": "558b558b2d7085e17b0ac51e850726a9bf4fa458fe3c2244f8fa1f05ea402036",
-  "tamanho": 12624384,
-  "assinatura": "t6vz90klH0Y2jjsZS+L2tnfv5gy2Z+WvHZIPKE/lX3PrBmQorqqWyYH0iZfGcgREZmoZvlzCD28Gvbfll24qDA=="
+  "arquivo": "versoes/0.8.4/PeiperBotNG.exe",
+  "sha256": "b957ee5122bc47b760dbd3eff5a862a91d0eb45b96a6d089c16abcb2befac7ba",
+  "tamanho": 12667392,
+  "assinatura": "pVOeEiPLuYnvOw0y8ggW4Md/ER7EaKtVbM9IK5n42wRORDGlbTMsV/ngASlLfrSa9DKc9czP3s98rnNP9/bGAg=="
 }
