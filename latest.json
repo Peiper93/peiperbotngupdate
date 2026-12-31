@@ -1,12 +1,12 @@
 {
-  "versao": "0.8.4",
+  "versao": "0.8.5",
   "novidades": [
-    "Na Caçada e no Bestiary, edite as porcentagens de vida e mana e o mínimo de monstros por magia ou runa. Os ajustes são separados por PT, modo e vocação.",
-    "As mudanças entram durante a caça. Só os valores editados ficam fixos. Use a seta para voltar ao automático.",
-    "O Knight agora usa limites de cura por faixa de nível e antecipa a Exura Gran Ico em relação à poção de vida."
+    "Corrigido o consumo excessivo de CPU que podia ocorrer ao minimizar e restaurar rapidamente o painel pela bandeja do Windows.",
+    "Na barra automática, escolha Todas as hunts ou Somente esta hunt. O bot lembra as porcentagens e o mínimo de monstros ao reabrir.",
+    "Os ajustes anteriores continuam valendo como padrão. Na edição por hunt, a seta restaura o valor geral e 0 ativa o automático só naquela hunt."
   ],
-  "arquivo": "versoes/0.8.4/PeiperBotNG.exe",
-  "sha256": "b957ee5122bc47b760dbd3eff5a862a91d0eb45b96a6d089c16abcb2befac7ba",
-  "tamanho": 12667392,
-  "assinatura": "pVOeEiPLuYnvOw0y8ggW4Md/ER7EaKtVbM9IK5n42wRORDGlbTMsV/ngASlLfrSa9DKc9czP3s98rnNP9/bGAg=="
+  "arquivo": "versoes/0.8.5/PeiperBotNG.exe",
+  "sha256": "d22f789213aea74c795b5141920710d83a79b82104dc90b2f2b22dee78171d53",
+  "tamanho": 12700672,
+  "assinatura": "qVpjEvM1x+Y+pYHHaJlbwKIdJYsvYChvtoShs3bSoju8lVs3pYXhoEWHlisC+zATuSL6bEg7WfxwftbGHnd9Cw=="
 }
