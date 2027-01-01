@@ -1,12 +1,12 @@
 {
-  "versao": "0.8.5",
+  "versao": "0.8.6",
   "novidades": [
-    "Corrigido o consumo excessivo de CPU que podia ocorrer ao minimizar e restaurar rapidamente o painel pela bandeja do Windows.",
-    "Na barra automática, escolha Todas as hunts ou Somente esta hunt. O bot lembra as porcentagens e o mínimo de monstros ao reabrir.",
-    "Os ajustes anteriores continuam valendo como padrão. Na edição por hunt, a seta restaura o valor geral e 0 ativa o automático só naquela hunt."
+    "Em computadores mais simples, as contas agora abrem uma de cada vez. O processador fica bem menos sobrecarregado na abertura e o PC trava menos.",
+    "Nesses computadores, a janela do jogo em uso também ficou mais leve durante a caça.",
+    "Enquanto as contas entram, o Painel continua atualizando e você pode pausar, retomar ou parar o bot. A caçada começa quando todas terminarem de abrir."
   ],
-  "arquivo": "versoes/0.8.5/PeiperBotNG.exe",
-  "sha256": "d22f789213aea74c795b5141920710d83a79b82104dc90b2f2b22dee78171d53",
-  "tamanho": 12700672,
-  "assinatura": "qVpjEvM1x+Y+pYHHaJlbwKIdJYsvYChvtoShs3bSoju8lVs3pYXhoEWHlisC+zATuSL6bEg7WfxwftbGHnd9Cw=="
+  "arquivo": "versoes/0.8.6/PeiperBotNG.exe",
+  "sha256": "fd3ce7ef35fc99d9d7894ad54668f553a60cf312b460293f19c7d887d4ea8efc",
+  "tamanho": 12717056,
+  "assinatura": "s+aRIWhjZI6SMBESMrrX80LtWYGwcfH5M4sxrsTfllV8w+dmZIkoMpQEjjWKKeaTaElfLRxAj+Y4uRmq3FaVCw=="
 }
