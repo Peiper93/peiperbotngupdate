@@ -1,12 +1,11 @@
 {
-  "versao": "0.8.6",
+  "versao": "0.8.7",
   "novidades": [
-    "Em computadores mais simples, as contas agora abrem uma de cada vez. O processador fica bem menos sobrecarregado na abertura e o PC trava menos.",
-    "Nesses computadores, a janela do jogo em uso também ficou mais leve durante a caça.",
-    "Enquanto as contas entram, o Painel continua atualizando e você pode pausar, retomar ou parar o bot. A caçada começa quando todas terminarem de abrir."
+    "A barra automática agora também escolhe as poções de vida e de mana de cada personagem para cada cave. O gasto com poções pode mudar.",
+    "Corrigido um ataque do Knight que o bot não conseguia colocar na barra."
   ],
-  "arquivo": "versoes/0.8.6/PeiperBotNG.exe",
-  "sha256": "fd3ce7ef35fc99d9d7894ad54668f553a60cf312b460293f19c7d887d4ea8efc",
-  "tamanho": 12717056,
-  "assinatura": "s+aRIWhjZI6SMBESMrrX80LtWYGwcfH5M4sxrsTfllV8w+dmZIkoMpQEjjWKKeaTaElfLRxAj+Y4uRmq3FaVCw=="
+  "arquivo": "versoes/0.8.7/PeiperBotNG.exe",
+  "sha256": "a28d8e5724b4eccd8f415a97a5cfc97180f662480da2d78ae5d53db05ad1d0d7",
+  "tamanho": 12729344,
+  "assinatura": "KSoj+oh/IuRi/4dW46SFghd0stSCP1RNUFrL89NyeoTFxYKNP7C0y8OweXqtxhX8ISPioN33DBhU796x0imoCA=="
 }
