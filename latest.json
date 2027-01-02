@@ -1,13 +1,11 @@
 {
-  "versao": "0.8.8",
+  "versao": "0.8.9",
   "novidades": [
-    "O painel ficou mais organizado, com o mesmo visual em todas as telas. No Bestiary, a fila aparece primeiro, e no Painel os comandos estão agrupados.",
-    "Importar um arquivo ou trocar tudo de uma vez agora pode ser desfeito. Fechar contas com o bot rodando, vender loot e parar uma PT pedem um segundo clique.",
-    "A stamina das contas aparece sempre em relação às 12 horas, com a meta do treino separada.",
-    "Textos e botões mais fáceis de ler, e o painel pode ser usado pelo teclado."
+    "A barra automática agora também funciona nas salas de quest: Yalahar, Annihilator e Wrath of the Emperor.",
+    "Ao voltar para a cidade, a sua barra volta como estava, igual nas caças."
   ],
-  "arquivo": "versoes/0.8.8/PeiperBotNG.exe",
-  "sha256": "6d47f0d6623284700eb45d7e8de372741f773d9692c626e9d4213941ef4edd3b",
-  "tamanho": 12938240,
-  "assinatura": "6Os6AV75GZSMU9BMxI67F5RAVNLbmE7wPSi4c0CAuiHumrY6IfVg7vvZ/AYveIcef4qI2A+ajsqks8ABygO8BQ=="
+  "arquivo": "versoes/0.8.9/PeiperBotNG.exe",
+  "sha256": "d344a0305a8fefa963adf9dec3c90b25afbd4cd356c5d0382c694b8cbe9aba96",
+  "tamanho": 12938752,
+  "assinatura": "hzZpBelmQ7J/9MyBIyDsxqKlfpd7rnAeXG1hfRzUOj0X2X0Nd5CHjS0ZeWVnMOpT+4pPlDp+LHzScwXvChgsAA=="
 }
